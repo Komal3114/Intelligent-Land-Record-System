@@ -1,0 +1,16 @@
+Flask==3.1.0
+Flask-CORS==5.0.1
+Flask-SQLAlchemy==3.1.1
+SQLAlchemy==2.0.36
+PyJWT==2.10.1
+bcrypt==4.2.1
+opencv-python-headless==4.11.0.86
+PyMuPDF==1.25.3
+pytesseract==0.3.13
+easyocr==1.7.2
+torch>=2.2.0
+torchvision>=0.17.0
+Pillow==11.1.0
+reportlab==4.3.1
+numpy>=1.26.4
+pytest==8.3.5

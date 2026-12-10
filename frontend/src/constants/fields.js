@@ -1,0 +1,15 @@
+export const STANDARD_LAND_FIELDS = [
+  { key: "owner_name", label: "Owner Name", required: true, placeholder: "e.g., Rajesh Kumar Sharma" },
+  { key: "father_husband_name", label: "Father's / Husband's Name", required: false, placeholder: "e.g., Mohan Lal Sharma" },
+  { key: "khasra_number", label: "Khasra Number", required: true, placeholder: "e.g., 142/2" },
+  { key: "khata_number", label: "Khata Number", required: false, placeholder: "e.g., KH-104" },
+  { key: "plot_number", label: "Plot Number", required: false, placeholder: "e.g., PL-12" },
+  { key: "village_name", label: "Village Name", required: true, placeholder: "e.g., Rampur" },
+  { key: "tehsil", label: "Tehsil", required: false, placeholder: "e.g., Sadar" },
+  { key: "district", label: "District", required: true, placeholder: "e.g., Lucknow" },
+  { key: "state", label: "State", required: false, placeholder: "e.g., Uttar Pradesh" },
+  { key: "land_area", label: "Land Area", required: true, placeholder: "e.g., 2.45 Hectares" },
+  { key: "land_type", label: "Land Type", required: false, placeholder: "e.g., Agricultural / Residential" },
+  { key: "survey_number", label: "Survey Number", required: false, placeholder: "e.g., SV-142/2" },
+  { key: "document_registration_number", label: "Document Registration Number", required: true, placeholder: "e.g., REG-UP-2024-8841" },
+];
